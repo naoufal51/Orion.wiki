@@ -51,12 +51,12 @@ We  jointly estimate AoA and AoD using a 2D music algorithm on phase corrected C
 
 The figure shown below represent the vaules computed for the following pseudo-spectrum:
 
-$$
+$$$
 \begin{equation}
 \textbf{P}(\theta_i,\phi_i)=\frac{1}{(\textbf{a}_r(\theta_i) \otimes \textbf{a}_t(\phi_i))^H.\textbf{Q}_n.\textbf{Q}_n^H(\textbf{a}_r(\theta_i) \otimes \textbf{a}_t(\phi_i))}
 \end{equation}
-$$
-with $\theta_i $ is the angle of arrival and $\phi_i$ is the angle of departure. The peak represent the AoA and AoD estimate.
+$$$
+with $$\theta_i $$ is the angle of arrival and $\phi_i$ is the angle of departure. The peak represent the AoA and AoD estimate.
 
 <img src="dod-doa.png" alt="Drawing" height="200"/>
 
