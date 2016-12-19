@@ -50,7 +50,7 @@ For the transmission we choose the injection mode based on lorcon-old.
 We  jointly estimate AoA and AoD using a 2D music algorithm on phase corrected CSI matrices collected through out the experiment for a subcarrier.
 
 The figure shown below represent the vaules computed for the following pseudo-spectrum:
-
+\alpha
 \begin{equation}
 \textbf{P}(\theta_i,\phi_i)=\frac{1}{(\textbf{a}_r(\theta_i) \otimes \textbf{a}_t(\phi_i))^H.\textbf{Q}_n.\textbf{Q}_n^H(\textbf{a}_r(\theta_i) \otimes \textbf{a}_t(\phi_i))}
 \end{equation}
