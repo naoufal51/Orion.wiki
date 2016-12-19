@@ -1,7 +1,7 @@
 
 # ORION Orientation Estimation Using Commodity Wi-Fi
 
-![drawing](exp_setup.jpg)
+<img src="exp_setup.jpg" style="width: 200px;"/>
 
 ## Implementation 
 
