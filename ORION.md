@@ -1,7 +1,7 @@
 
 # ORION Orientation Estimation Using Commodity Wi-Fi
 
-<img src="img/exp_setup.jpg" style="width: 200px;">
+<img src="//dl.dropboxusercontent.com/s/xlcw56r9k66b8o5/exp_setup.jpg?dl=0" style="width: 200px;">
 
 ## Implementation 
 
@@ -58,7 +58,7 @@ $$
 $$
 with $\theta_i $ is the angle of arrival and $\phi_i$ is the angle of departure. The peak represent the AoA and AoD estimate.
 
-<img src="img/dod-doa.png" style="width: 500px;"/>
+<img src=="//dl.dropboxusercontent.com/s/xlcw56r9k66b8o5/exp_setup.jpg?dl=0" style="width: 500px;"/>
 
 
 ```python
