@@ -1,6 +1,6 @@
 # ORION Orientation Estimation Using Commodity Wi-Fi
 
-<img src="/code/img/exp_setup.jpg" alt="Drawing" height="300px">
+<img src="exp_setup.jpg" alt="Drawing" height="300px">
 
 ## Implementation 
 
@@ -50,7 +50,7 @@ We  jointly estimate AoA and AoD using a 2D MUSIC algorithm on phase corrected C
 
 The figure shown below represent the vaules computed for the pseudo-spectrum. The peak represents the AoA and AoD estimates:
 
-<img src="/code/img/dod-doa.png" alt="Drawing" height="200"/>
+<img src="dod-doa.png" alt="Drawing" height="200"/>
 
 
 ```python
@@ -64,7 +64,7 @@ music(csi_corr, csi_target, 2, 3, 0.5, 0.5,640)
 ```
 
 
-![png](/code/img/output_6_0.png)
+![png](output_6_0.png)
 
 
 
@@ -105,11 +105,11 @@ for i in range(1900):
 ```
 
 
-![png](/code/img/output_7_0.png)
+![png](output_7_0.png)
 
 
 
-![png](/code/img/output_7_1.png)
+![png](output_7_1.png)
 
 
 
@@ -151,7 +151,7 @@ plt.show()
 ```
 
 
-![png](/code/img/output_12_0.png)
+![png](output_12_0.png)
 
 
 
@@ -188,7 +188,7 @@ plt.show()
 ```
 
 
-![png](/code/img/output_13_0.png)
+![png](output_13_0.png)
 
 
 So after applying an outlier removal using a Hampel identifier and a Kalman filter on a our estimated data we have significantly decreased the noise and increase the overall accuracy.
